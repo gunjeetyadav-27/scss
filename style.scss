@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+@mixin flexcenter(){
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@import 'button';
+
+main{
+  
+  height: 100%;
+  width: 100%;
+  background-color: grey;
+  section{
+  height: 400px;
+  width: 350px;
+  background-color: pink;
+  @include flexcenter();
+
+  .pink{
+    @include button-style(rgb(238, 0, 255));
+
+  }
+  
+  .green{
+    @include button-style(rgb(0, 255, 42));
+  }
+}
+}
